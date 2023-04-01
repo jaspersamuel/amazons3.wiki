@@ -5,8 +5,7 @@ Welcome to the amazons3 wiki!
 <ul> 2. Search for Amazon S3 </ul>
 <ul> 3. Click on create bucket </ul>
 <ul> 4. Give a name to the bucket (name should be globally unique </ul>
-![image](https://user-images.githubusercontent.com/52883276/229296830-d6fe6b63-3820-47a0-846a-afafa104a2dd.png)
-
+![](https://user-images.githubusercontent.com/52883276/229296830-d6fe6b63-3820-47a0-846a-afafa104a2dd.png)
 
 <ul> 5. Un check Block public access </ul>
 <ul> 6. Scroll down and click on Create bucket </ul>
